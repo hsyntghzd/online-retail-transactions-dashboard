@@ -21,7 +21,7 @@ The project uses an online retail transactions dataset containing information ab
 
 ## Dashboard Preview
 
-![Dashboard Preview](Dashboard.png)
+![Dashboard Preview](dashboard.png)
 
 ## Project Objectives
 - Analyze online retail transaction data.
